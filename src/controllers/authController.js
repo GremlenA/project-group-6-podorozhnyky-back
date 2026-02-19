@@ -4,6 +4,7 @@ import { User } from "../models/user.js";
 import { createSession } from "../services/auth.js";
 import { Session } from "../models/session.js";
 import { setSessionCookies } from "../services/auth.js";
+import bcrypt from "bcrypt";
 
 //ПУБЛІЧНИЙ ендпоінт реєстрації користувача
 export const registerUser = async (req, res) => {
